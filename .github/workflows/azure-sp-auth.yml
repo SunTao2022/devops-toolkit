@@ -20,4 +20,5 @@ jobs:
             --username "$ARM_CLIENT_ID" \
             --password "$ARM_CLIENT_SECRET" \
             --tenant "$ARM_TENANT_ID"
-          az account show --query "{subscription:id, name:name}" -o tsv
+          az account show --output none
+          echo "Azure authentication succeeded."
